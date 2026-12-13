@@ -1,0 +1,129 @@
+Verification of the delivered Lean sources
+
+Lean checked the modules in dependency order using the local precompiled mathlib cache.
+The final successful runs for each file are collected below. No network fetch or Lake
+dependency build was required for these checks. Cached dependencies are omitted from the ZIP.
+
+For M = Core, Extras, Reductions, Theorems, Appendix, GMM
+  lean -j1 -M1800 -DElab.async=false -o .lake/build/lib/lean/M.olean M.lean
+For the complete axiom audit
+  lean -j1 -M1800 -DElab.async=false Audit.lean
+
+The source hashes are listed in SHA256SUMS.
+
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Checking Core.lean
+PASS Core.lean
+Checking Extras.lean
+PASS Extras.lean
+Checking Reductions.lean
+PASS Reductions.lean
+Checking Theorems.lean
+PASS Theorems.lean
+Checking Appendix.lean
+PASS Appendix.lean
+Checking GMM.lean
+PASS GMM.lean
+Checking Audit.lean
+Checking Core (1168 declarations)
+Checking Extras (306 declarations)
+Checking Reductions (465 declarations)
+Checking Theorems (399 declarations)
+Checking Appendix (181 declarations)
+Checking GMM (0 declarations)
+Audited 2519 module declarations, including 2245 names beginning with GMM. Only propext, Classical.choice, Quot.sound allowed.
+'GMM.PSD.integral_density_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.PSD.integral_background_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.OrthonormalReferences.fittedDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.OrthonormalReferences.fittedDensity_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.OrthonormalReferences.fitted_relativeLoss_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.SquareRoot.normalized_sq_error_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.SquareRoot.normalized_abs_integral_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.SquareRoot.normalized_square_density_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.kl_integral_eq_relativeRisk_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.paper_kl_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Parameters.covariance_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Parameters.exp_error_le_sq_of_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.AffineHermite.references' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.TensorHermite.card_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.HermiteApproximation.hermiteBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.GaussianHermite.univariate_gaussian_approximation_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GMM.RelativeGaussian.affineLogRatio_second_moment_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GMM.RelativeBounds.affineLogRatio_second_moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Assembly.exists_psd_kl_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Floor.hellinger_to_kl_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.ModelLipschitz.modelLoss_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.ModelConcentration.uniform_model_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.ModelOptimization.empirical_optimization_accuracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Learner.mixture_learner_tv_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Rejection.normalized_acceptedMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Rejection.geometric_proposalCount_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.GaussianDiagonalization.relativeDensity_eq_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.TensorApproximation.diagonal_gaussian_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.GaussianApproximation.exists_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.GaussianApproximation.root_error_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.GaussianCertificates.positiveLog_moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.GaussianLearner.exists_kl_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.GaussianLearner.learnedDensity_kl_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.GaussianLearner.fit_kl_tv_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.GaussianLearner.fit_tv_failure_default' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.GaussianExamples.exact_reference_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.GaussianExamples.exact_references_fit_tv_failure_default' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GMM.ModelRejection.learned_normalized_acceptedMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.RejectionProcess.firstSuccessIndex_map_eq_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.RejectionProcess.firstSuccessIndex_expected_proposals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.ModelRejection.fitted_repeated_trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.MainResults.general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.MainResults.well_conditioned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.HermiteEnvelope.proposition_B3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.IKReduction.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.WarmStart.fit_from_population' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Whitening.fromMatrix_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Whitening.fromMatrix_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.WellIID.regular_of_decoders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.GaussianEven.linear_gaussian_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Quadratic.bilinearHC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Quadratic.claim_D3_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Anchors.SOS.iff_finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.SharpKL.claim_A7_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.SharpMoment.claim_A8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.SharpMoment.lemma_A6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Floor.lemma_A10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.RotatedEnergy.claim_A1_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.MatrixEnergy.claim_A1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.MatrixEnergy.claim_A5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.General.total_from_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.WarmStart.Plan.warm_resources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.WarmStart.Plan.total_resources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.WarmStart.Plan.wellExponent_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.IID.fit_from_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.WellIID.fit_from_decoders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.FirstAccepted.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.UniformTrial.coordinate_sampler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.UniformTrial.learned_sampler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Wald.expected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.BlockSampler.learned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.SamplingCost.block_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Paper.theorem_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Paper.theorem_1_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Floor.claim_A11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Floor.claim_A12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.RotatedTilt.claim_A2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.DetEnergy.claim_A3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.MatrixEnergy.claim_A4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Paper.lemma_C3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Paper.lemma_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.SharpRelative.lemma_C4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.BlockSampler.acceptance_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.BlockSampler.weighted_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.Wald.coordinate_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.WarmStart.standardPlan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.IID.coverage_from_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GMM.WellIID.lemma_D1' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Audit.lean
