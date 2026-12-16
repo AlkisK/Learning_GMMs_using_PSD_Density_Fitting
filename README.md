@@ -1,6 +1,6 @@
 # Learning Gaussian mixtures by PSD density fitting
 
-This Lean 4 project formalizes the Gaussian estimation arguments in the supplied manuscript *Learning Gaussian Mixture Models using PSD Density Fitting*. It extends the earlier fixed-list project. Start with the last section of [Appendix.lean](Appendix.lean), named **Conclusions**. Importing `GMM` makes all results available.
+This Lean 4 project formalizes the Gaussian estimation arguments in the supplied manuscript *Learning Gaussian Mixture Models using PSD Density Fitting*. Start with the last section of [Appendix.lean](Appendix.lean), named **Conclusions**. Importing `GMM` makes all results available.
 
 | Result | Lean declaration |
 |---|---|
