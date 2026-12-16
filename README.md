@@ -51,12 +51,6 @@ The observations in both main probability statements have the mixture law. The f
 
 No theorem assumes successful reference-list coverage in the two top-level reductions. The external results appear as ordinary function arguments and propositions, never as new Lean axioms.
 
-## Sampling detail
-
-The global rejection sampler in Appendix B of the manuscript uses Jm expected proposals. If a full density evaluation costs order J, multiplying these costs gives quadratic dependence on J. The project verifies the global sampler and also a conditional version for the advertised linear dependence. Here m is the number of Hermite features per reference.
-
-Draw a block j with probability (1−γ) tr(Aⱼ) + γ/J. Draw the envelope for that block and accept using its normalized contribution to the fitted density. This needs exactly m proposals on average and one block for each ratio evaluation. The conditional weights, acceptance formula, almost-sure termination, output law and expectation are in `GMM.BlockSampler`. `GMM.Wald.expected` handles random per-trial costs even when the cost and acceptance depend on the same trial. `GMM.SamplingCost` gives the arithmetic estimates for Hermite recurrences and dense operations.
-
 ## Inspect the evidence
 
 [Coverage](COVERAGE.md) matches the manuscript to the proofs and describes representation choices. [Index](INDEX.md) locates the individual sections. [Verification](VERIFICATION.txt) records the local Lean checks. [Audit.lean](Audit.lean) inspects axiom dependencies and fails on any dependency outside `propext`, `Classical.choice` and `Quot.sound`. A proof using a placeholder would fail this check. Reading the statements remains necessary to compare their hypotheses to the paper.
