@@ -1,7 +1,5 @@
 # Learning Gaussian mixtures by PSD density fitting
 
-The main pdf is https://github.com/AlkisK/Learning_GMMs_using_PSD_Density_Fitting/blob/main/Learning_Gaussian_Mixture_Models_using_PSD_Density_Fitting.pdf
-
 This Lean 4 project formalizes the Gaussian estimation arguments in the supplied manuscript *Learning Gaussian Mixture Models using PSD Density Fitting*. Start with the last section of [Appendix.lean](Appendix.lean), named **Conclusions**. Importing `GMM` makes all results available.
 
 | Result | Lean declaration |
